@@ -4,10 +4,10 @@
 
 Содержание Wiki
 
-* [Home](google.com)
+* [Home](gogle.com)
 
-* [About](google.com)
+* [About](oogle.com)
 
-* [Documentation](google.com)
+* [Documentation](oogle.com)
 
 * [Team](google.com)
