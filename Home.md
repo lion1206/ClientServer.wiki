@@ -6,8 +6,8 @@
 
 * [Home](gogle.com)
 
-* [About](oogle.com)
+* [About](Boogle.com)
 
-* [Documentation](oogle.com)
+* [Documentation](Dogle.com)
 
-* [Team](google.com)
+* [Team](goog.com)
